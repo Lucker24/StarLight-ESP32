@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/Sternenhimmel_Web_V34/
+!/Sternenhimmel_Web_V34/*.ino
+!/Sternenhimmel_Web_V34/*.md
+!/Sternenhimmel_Web_V34/*.h
+!/Sternenhimmel_Web_V34/src/
+!/Sternenhimmel_Web_V34/src/Ortsdaten.cpp
